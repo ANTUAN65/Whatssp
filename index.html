@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio de sesión con QR</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+
+
+<body>
+
+<header class="top-bar">
+  <span class="app-name">WhatsApp</span>
+</header>
+
+<main class="main-container">
+
+  <!-- Card superior -->
+  <div class="download-card">
+    <div class="download-left">
+      <div class="icon-box">📞</div>
+      <div>
+        <strong>Descarga la aplicación para Windows</strong>
+        <p>Descarga la aplicación para Windows y disfruta una experiencia más rápida.</p>
+      </div>
+    </div>
+    <button class="download-btn">Descargar</button>
+  </div>
+
+  <!-- Card principal -->
+  <div class="login-card">
+    <div class="steps">
+      <h2>Pasos para iniciar sesión</h2>
+
+      <ol>
+        <li>Escanea el código QR con la cámara del teléfono.</li>
+        <li>Toca el enlace para abrir la aplicación.</li>
+        <li>Vuelve a escanear el código QR para vincular.</li>
+      </ol>
+
+      <a href="#" class="help-link">¿Necesitas ayuda?</a>
+
+      <div class="options">
+        <label>
+          <input type="checkbox" checked>
+          Mantener la sesión iniciada en este navegador
+        </label>
+
+        <a href="#" class="phone-login">Iniciar sesión con número de teléfono</a>
+      </div>
+    </div>
+
+    <div class="qr-box">
+      <div id="qrcode"></div>
+      <button onclick="generarQR()">Actualizar QR</button>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>¿No tienes una cuenta? <a href="#">Primeros pasos</a></p>
+</footer>
+
+<script>
+function generarQR() {
+  const datosDemo = JSON.stringify({
+    usuario: "alumno_demo",
+    sesion: "qr_vulnerable",
+    tiempo: Date.now()
+  });
+
+  document.getElementById("qrcode").innerHTML = "";
+  new QRCode(document.getElementById("qrcode"), {
+    text: datosDemo,
+    width: 220,
+    height: 220
+  });
+}
+
+generarQR();
+</script>
+
+</body>
+</html>

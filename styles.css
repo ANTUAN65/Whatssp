@@ -1,0 +1,126 @@
+*{
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fef7ee;
+  color: #111;
+}
+
+.top-bar {
+  padding: 20px 40px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #25D366;
+}
+
+.main-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.download-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.download-left {
+  display: flex;
+  gap: 15px;
+}
+
+.icon-box {
+  width: 40px;
+  height: 40px;
+  background: #e8f5e9;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.download-btn {
+  background: #25D366;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+}
+
+.steps {
+  width: 55%;
+}
+
+.steps h2 {
+  margin-top: 0;
+}
+
+.steps ol {
+  padding-left: 20px;
+}
+
+.steps li {
+  margin-bottom: 10px;
+}
+
+.help-link {
+  display: inline-block;
+  margin: 10px 0;
+  color: #25D366;
+  text-decoration: none;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.phone-login {
+  color: #25D366;
+  text-decoration: none;
+}
+
+.qr-box {
+  width: 40%;
+  text-align: center;
+}
+
+.qr-box button {
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  margin: 40px 0;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #25D366;
+  text-decoration: none;
+}
